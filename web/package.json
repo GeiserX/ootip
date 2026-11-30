@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@tari-project/ootle": "0.19.1",
+    "@tari-project/ootle": "0.23.0",
     "typescript": "7.0.2",
     "vite": "8.4.0",
     "vitest": "5.1.1"

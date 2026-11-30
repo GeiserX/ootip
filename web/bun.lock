@@ -5,7 +5,7 @@
     "": {
       "name": "ootip-web",
       "devDependencies": {
-        "@tari-project/ootle": "0.19.1",
+        "@tari-project/ootle": "0.23.0",
         "typescript": "7.0.2",
         "vite": "8.4.0",
         "vitest": "5.1.1",
@@ -55,13 +55,13 @@
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.0.1", "", {}, "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw=="],
 
-    "@tari-project/ootle": ["@tari-project/ootle@0.19.1", "", { "dependencies": { "@tari-project/ootle-ts-bindings": "^1.66.0", "@tari-project/ootle-wasm": "^0.55.0", "@tari-project/ootle-wasm-bor": "^0.55.0" } }, "sha512-/pCbIoFgkbIlToA/K69acEu+pylfJMDkkaWGFbsGwdQ1JYWPV/8JsKlZuNysLIF+q1CVbGqn04CgJlb6FBR38w=="],
+    "@tari-project/ootle": ["@tari-project/ootle@0.23.0", "", { "dependencies": { "@tari-project/ootle-ts-bindings": "^1.66.2", "@tari-project/ootle-wasm": "^0.57.0", "@tari-project/ootle-wasm-bor": "^0.57.0" } }, "sha512-0eDoqlancoNtAKwSxeuuv4POlJk9jSY2UbkJC2kiXF5Rp6XPzb3SGaWLHSFTWtQs21sXA9Smz2A7oSJMP/XTcQ=="],
 
-    "@tari-project/ootle-ts-bindings": ["@tari-project/ootle-ts-bindings@1.66.0", "", { "dependencies": { "bech32": "^2.0.0" } }, "sha512-F/Rg+NWahuv5p7kVrltz5I5n60Ku+DbK0PLHE/Cw1vvWMSjU7nuuic9XUOowSWDETBgVQRqOJq2ngIduUmH4lA=="],
+    "@tari-project/ootle-ts-bindings": ["@tari-project/ootle-ts-bindings@1.66.2", "", { "dependencies": { "bech32": "^2.0.0" } }, "sha512-hzQTwHA1AnDxud012ZlRx9qtJYhZYSJvQVqxPFTOySU1gGsawX10CcCMBFV7e+ATqvPIZ22wpdpAn+cN5N3UUA=="],
 
-    "@tari-project/ootle-wasm": ["@tari-project/ootle-wasm@0.55.0", "", {}, "sha512-fkVigkC/GuHN/EPEhcvLiQQKHPD6G3XFIjDI0me8t2WI61KDjPPn8ka7L8zAV3VRNVx1bPya+2eksJbo719eVA=="],
+    "@tari-project/ootle-wasm": ["@tari-project/ootle-wasm@0.57.0", "", {}, "sha512-2Fy5bLqy0gav5O5kSWyV7ZyImVd/lYtDJbcLvkRlhTDJds+MSO933Xu5WfLxbGh+kfN6cp0AZq9YutbmTwDmvg=="],
 
-    "@tari-project/ootle-wasm-bor": ["@tari-project/ootle-wasm-bor@0.55.0", "", {}, "sha512-rpbL+myNUozGkijgWt3y1DT4MH0MK0GTtN/iVAEF1w9ye0QSAS+UFnohhbwcd6n1riT1ebtfcaipz2JfHVflmg=="],
+    "@tari-project/ootle-wasm-bor": ["@tari-project/ootle-wasm-bor@0.57.0", "", {}, "sha512-iiWX65LGc3o1ceJybX9TEKopx85sJr4g+uZPxN8fSJkyc3OxN8z8jgkrWEwMjz5DPkuIiysLc0LvdHP07aKqgg=="],
 
     "@types/chai": ["@types/chai@5.2.3", "", { "dependencies": { "@types/deep-eql": "*", "assertion-error": "^2.0.1" } }, "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA=="],
 
